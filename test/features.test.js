@@ -13,3 +13,10 @@ describe('feature version lists', () => {
     })
   }
 })
+
+it('uses proportional liquid gravity with the Java 26.3 registry', () => {
+  const data = require('minecraft-data')('26.3')
+  const physics = require('../').Physics(data, {})
+  expect(physics.waterGravity).toBe(physics.gravity / 16)
+  expect(physics.lavaGravity).toBe(physics.gravity / 4)
+})

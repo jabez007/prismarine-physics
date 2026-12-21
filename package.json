@@ -35,7 +35,7 @@
     "standard": "^17.0.0"
   },
   "dependencies": {
-    "minecraft-data": "^3.0.0",
+    "minecraft-data": "git+https://github.com/jabez007/node-minecraft-data.git#a15663e136bdd1adb8f595f497ade53014196044",
     "prismarine-nbt": "^2.0.0",
     "vec3": "^0.2.0"
   }
